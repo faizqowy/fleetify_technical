@@ -1,0 +1,17 @@
+# Go build artifacts
+/backend/server.exe
+*.exe
+*.log
+
+# Environment and local databases
+/backend/.env
+/backend/test.db
+
+# IDE/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend (if used)
+/frontend/node_modules/
